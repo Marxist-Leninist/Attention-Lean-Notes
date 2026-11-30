@@ -1,0 +1,3 @@
+'GroupedAttention.grouped_numerator' depends on axioms: [propext, Quot.sound]
+'GroupedAttention.grouped_denominator' depends on axioms: [propext]
+'GroupedAttention.explicit_square' depends on axioms: [propext]

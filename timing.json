@@ -1,0 +1,98 @@
+[
+  {
+    "n": 512,
+    "unique_keys": 32,
+    "variant": "all",
+    "max_abs_error": 9.992007221626409e-16,
+    "dense_ms": 7.710395380854607,
+    "grouped_ms": 0.46177394688129425,
+    "within_workload_index": {
+      "dense": 5.988978827569697,
+      "grouped": 100.0
+    }
+  },
+  {
+    "n": 512,
+    "unique_keys": 32,
+    "variant": "causal",
+    "max_abs_error": 2.6645352591003757e-15,
+    "dense_ms": 10.182907804846764,
+    "grouped_ms": 18.37372500449419,
+    "within_workload_index": {
+      "dense": 100.0,
+      "grouped": 55.421030859861226
+    }
+  },
+  {
+    "n": 1536,
+    "unique_keys": 32,
+    "variant": "all",
+    "max_abs_error": 4.718447854656915e-16,
+    "dense_ms": 47.90748469531536,
+    "grouped_ms": 2.307439222931862,
+    "within_workload_index": {
+      "dense": 4.816448280695261,
+      "grouped": 100.0
+    }
+  },
+  {
+    "n": 1536,
+    "unique_keys": 32,
+    "variant": "causal",
+    "max_abs_error": 2.1094237467877974e-15,
+    "dense_ms": 83.97579472512007,
+    "grouped_ms": 56.45315442234278,
+    "within_workload_index": {
+      "dense": 67.22550778725251,
+      "grouped": 100.0
+    }
+  },
+  {
+    "n": 3072,
+    "unique_keys": 32,
+    "variant": "all",
+    "max_abs_error": 3.608224830031759e-16,
+    "dense_ms": 172.99660947173834,
+    "grouped_ms": 3.9567817002534866,
+    "within_workload_index": {
+      "dense": 2.287201877733845,
+      "grouped": 100.0
+    }
+  },
+  {
+    "n": 3072,
+    "unique_keys": 32,
+    "variant": "causal",
+    "max_abs_error": 1.887379141862766e-15,
+    "dense_ms": 343.5793025419116,
+    "grouped_ms": 96.3669503107667,
+    "within_workload_index": {
+      "dense": 28.047949803091342,
+      "grouped": 100.0
+    }
+  },
+  {
+    "n": 1536,
+    "unique_keys": 1536,
+    "variant": "all",
+    "max_abs_error": 6.661338147750939e-15,
+    "dense_ms": 42.21440013498068,
+    "grouped_ms": 45.94067204743624,
+    "within_workload_index": {
+      "dense": 100.0,
+      "grouped": 91.88894775285834
+    }
+  },
+  {
+    "n": 1536,
+    "unique_keys": 1536,
+    "variant": "causal",
+    "max_abs_error": 7.327471962526033e-15,
+    "dense_ms": 75.07927343249321,
+    "grouped_ms": 138.42695858329535,
+    "within_workload_index": {
+      "dense": 100.0,
+      "grouped": 54.23746515915534
+    }
+  }
+]
